@@ -1,0 +1,116 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using AutoMapper;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using portfolioAPI.DTOs.SkillDTO;
+using portfolioAPI.Models;
+
+namespace portfolioAPI.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class SkillsController : ControllerBase
+    {
+        private readonly PortfolioContext _context;
+        private readonly IMapper _mapper;
+
+        public SkillsController(PortfolioContext context, IMapper mapper)
+        {
+            _context = context;
+            _mapper = mapper;
+        }
+
+        // GET: api/Skills
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<Skill>>> GetSkill()
+        {
+            var skill = await _context.Skill.ToListAsync();
+            var skillReadDTO = _mapper.Map<List<SkillReadDTO>>(skill);
+            return Ok(skillReadDTO);
+            //return await _context.Skill.ToListAsync();
+        }
+
+        // GET: api/Skills/5
+        [HttpGet("{id}")]
+        public async Task<ActionResult<Skill>> GetSkill(int id)
+        {
+            var skill = await _context.Skill.FindAsync(id);
+            var skillReadDTO = _mapper.Map<SkillReadDTO>(skill);
+
+            if (skill == null)
+            {
+                return NotFound();
+            }
+            return Ok(skillReadDTO);
+        }
+
+        // PUT: api/Skills/5
+        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
+        [HttpPut("{id}")]
+        public async Task<IActionResult> PutSkill(int id, SkillUpdateDTO skillUpdateDTO)
+        {
+            var skill = _mapper.Map<Models.Skill>(skillUpdateDTO);
+            if (id != skill.SkillId)
+            {
+                return BadRequest();
+            }
+
+            _context.Entry(skill).State = EntityState.Modified;
+
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                if (!SkillExists(id))
+                {
+                    return NotFound();
+                }
+                else
+                {
+                    throw;
+                }
+            }
+
+            return Ok(skillUpdateDTO);
+        }
+
+        // POST: api/Skills
+        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
+        [HttpPost]
+        public async Task<ActionResult<Skill>> PostSkill(SkillCreateDTO skillCreateDTO)
+        {
+            var skill = _mapper.Map<Models.Skill>(skillCreateDTO);
+            _context.Skill.Add(skill);
+            await _context.SaveChangesAsync();
+
+            return CreatedAtAction("GetSkill", new { id = skillCreateDTO.SkillId }, skillCreateDTO);
+        }
+
+        // DELETE: api/Skills/5
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteSkill(int id)
+        {
+            var skill = await _context.Skill.FindAsync(id);
+            if (skill == null)
+            {
+                return NotFound();
+            }
+
+            _context.Skill.Remove(skill);
+            await _context.SaveChangesAsync();
+
+            return NoContent();
+        }
+
+        private bool SkillExists(int id)
+        {
+            return _context.Skill.Any(e => e.SkillId == id);
+        }
+    }
+}
