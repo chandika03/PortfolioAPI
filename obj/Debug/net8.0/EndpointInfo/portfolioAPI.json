@@ -930,6 +930,45 @@
         }
       }
     },
+    "/api/references/referenceName/{referenceName}": {
+      "get": {
+        "tags": [
+          "References"
+        ],
+        "parameters": [
+          {
+            "name": "referenceName",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReferenceReadDTO"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReferenceReadDTO"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReferenceReadDTO"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/api/Skills": {
       "get": {
         "tags": [

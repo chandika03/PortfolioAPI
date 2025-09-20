@@ -261,3 +261,4 @@ D:\ALL\Inspire\portfolioAPI\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Draw
 D:\ALL\Inspire\portfolioAPI\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
 D:\ALL\Inspire\portfolioAPI\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
 D:\ALL\Inspire\portfolioAPI\bin\Debug\net8.0\AutoMapper.dll
+D:\ALL\Inspire\portfolioAPI\obj\Debug\net8.0\portfolioAPI.sourcelink.json

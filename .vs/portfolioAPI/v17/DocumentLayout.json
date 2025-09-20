@@ -3,80 +3,36 @@
   "WorkspaceRootPath": "D:\\ALL\\Inspire\\portfolioAPI\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\controllers\\workexperiencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:controllers\\workexperiencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\repositories\\specificrepositories\\referencespecificrepositories\\referencespecificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:repositories\\specificrepositories\\referencespecificrepositories\\referencespecificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\portfoliocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\portfoliocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\repositories\\specificrepositories\\referencespecificrepositories\\ireferencespecificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:repositories\\specificrepositories\\referencespecificrepositories\\ireferencespecificrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\workexperience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\workexperience.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\dtos\\workexperiencedto\\workexperiencecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:dtos\\workexperiencedto\\workexperiencecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\dtos\\workexperiencedto\\workexperiencereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:dtos\\workexperiencedto\\workexperiencereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\dtos\\workexperiencedto\\workexperienceupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:dtos\\workexperiencedto\\workexperienceupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:controllers\\skillscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\repositories\\genericrepositories\\genericrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:repositories\\genericrepositories\\genericrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\controllers\\referencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:controllers\\referencescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\controllers\\educationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:controllers\\educationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\dtos\\profiledto\\profilecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:dtos\\profiledto\\profilecreatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\profile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\repositories\\genericrepositories\\igenericrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:repositories\\genericrepositories\\igenericrepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\reference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\reference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\education.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\models\\certificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:models\\certificate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|d:\\all\\inspire\\portfolioapi\\controllers\\certificatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F3780FBA-F3DD-48D8-8F84-7FB49C771066}|portfolioAPI.csproj|solutionrelative:controllers\\certificatescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -104,247 +60,104 @@
         },
         {
           "DockedWidth": 226,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "WorkExperiencesController.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\WorkExperiencesController.cs",
-              "RelativeDocumentMoniker": "Controllers\\WorkExperiencesController.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\WorkExperiencesController.cs",
-              "RelativeToolTip": "Controllers\\WorkExperiencesController.cs",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAowHAAAAAJAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "IReferenceSpecificRepositories.cs",
+              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\IReferenceSpecificRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\IReferenceSpecificRepositories.cs",
+              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\IReferenceSpecificRepositories.cs",
+              "RelativeToolTip": "Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\IReferenceSpecificRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T08:56:12.998Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T05:22:44.597Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "PortfolioContext.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\PortfolioContext.cs",
-              "RelativeDocumentMoniker": "Models\\PortfolioContext.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\PortfolioContext.cs",
-              "RelativeToolTip": "Models\\PortfolioContext.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "ReferenceSpecificRepositories.cs",
+              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\ReferenceSpecificRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\ReferenceSpecificRepositories.cs",
+              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\ReferenceSpecificRepositories.cs",
+              "RelativeToolTip": "Repositories\\SpecificRepositories\\ReferenceSpecificRepositories\\ReferenceSpecificRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:24:27.9Z",
+              "WhenOpened": "2025-09-19T05:22:20.645Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "WorkExperience.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\WorkExperience.cs",
-              "RelativeDocumentMoniker": "Models\\WorkExperience.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\WorkExperience.cs",
-              "RelativeToolTip": "Models\\WorkExperience.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Title": "GenericRepositories.cs",
+              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\GenericRepositories\\GenericRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\GenericRepositories\\GenericRepositories.cs",
+              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\GenericRepositories\\GenericRepositories.cs",
+              "RelativeToolTip": "Repositories\\GenericRepositories\\GenericRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:25:24.54Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T04:24:37.997Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 5,
+              "Title": "IGenericRepositories.cs",
+              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\GenericRepositories\\IGenericRepositories.cs",
+              "RelativeDocumentMoniker": "Repositories\\GenericRepositories\\IGenericRepositories.cs",
+              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Repositories\\GenericRepositories\\IGenericRepositories.cs",
+              "RelativeToolTip": "Repositories\\GenericRepositories\\IGenericRepositories.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-19T04:23:56.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAABcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T09:59:52.994Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T04:59:21.647Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "appsettings.Development.json",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\appsettings.Development.json",
-              "RelativeToolTip": "appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-18T05:00:52.081Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\appsettings.json",
-              "RelativeDocumentMoniker": "appsettings.json",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\appsettings.json",
-              "RelativeToolTip": "appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-09-18T05:00:50.782Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "WorkExperienceCreateDTO.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceCreateDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\WorkExperienceDTO\\WorkExperienceCreateDTO.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceCreateDTO.cs",
-              "RelativeToolTip": "DTOs\\WorkExperienceDTO\\WorkExperienceCreateDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T09:37:58.901Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "WorkExperienceReadDTO.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceReadDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\WorkExperienceDTO\\WorkExperienceReadDTO.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceReadDTO.cs",
-              "RelativeToolTip": "DTOs\\WorkExperienceDTO\\WorkExperienceReadDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T09:01:33.542Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "WorkExperienceUpdateDTO.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceUpdateDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\WorkExperienceDTO\\WorkExperienceUpdateDTO.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\WorkExperienceDTO\\WorkExperienceUpdateDTO.cs",
-              "RelativeToolTip": "DTOs\\WorkExperienceDTO\\WorkExperienceUpdateDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T09:05:22.295Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 3,
               "Title": "ReferencesController.cs",
               "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\ReferencesController.cs",
               "RelativeDocumentMoniker": "Controllers\\ReferencesController.cs",
               "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\ReferencesController.cs",
               "RelativeToolTip": "Controllers\\ReferencesController.cs",
-              "ViewState": "AgIAAEQAAAAAAAAAAAAkwF0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEAAAAAiAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T06:37:45.498Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-19T04:36:35.243Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "SkillsController.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\SkillsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\SkillsController.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\SkillsController.cs",
-              "RelativeToolTip": "Controllers\\SkillsController.cs",
-              "ViewState": "AgIAAEYAAAAAAAAAAAAkwFwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-16T05:59:08.104Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "EducationsController.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\EducationsController.cs",
-              "RelativeDocumentMoniker": "Controllers\\EducationsController.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\EducationsController.cs",
-              "RelativeToolTip": "Controllers\\EducationsController.cs",
-              "ViewState": "AgIAACkAAAAAAAAAAAAgwEQAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-18T06:15:33.532Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "ProfileCreateDTO.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\ProfileDTO\\ProfileCreateDTO.cs",
-              "RelativeDocumentMoniker": "DTOs\\ProfileDTO\\ProfileCreateDTO.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\DTOs\\ProfileDTO\\ProfileCreateDTO.cs",
-              "RelativeToolTip": "DTOs\\ProfileDTO\\ProfileCreateDTO.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:40:31.731Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Skill.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Skill.cs",
-              "RelativeDocumentMoniker": "Models\\Skill.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Skill.cs",
-              "RelativeToolTip": "Models\\Skill.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:25:12.531Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 6,
               "Title": "Reference.cs",
               "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Reference.cs",
               "RelativeDocumentMoniker": "Models\\Reference.cs",
               "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Reference.cs",
               "RelativeToolTip": "Models\\Reference.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAYwAYAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:24:55.704Z"
+              "WhenOpened": "2025-09-19T05:28:53.983Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Certificate.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Certificate.cs",
-              "RelativeDocumentMoniker": "Models\\Certificate.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Certificate.cs",
-              "RelativeToolTip": "Models\\Certificate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "DocumentIndex": 7,
+              "Title": "CertificatesController.cs",
+              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\CertificatesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CertificatesController.cs",
+              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Controllers\\CertificatesController.cs",
+              "RelativeToolTip": "Controllers\\CertificatesController.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:24:07.166Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Education.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Education.cs",
-              "RelativeDocumentMoniker": "Models\\Education.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Education.cs",
-              "RelativeToolTip": "Models\\Education.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T07:20:34.516Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Project.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Project.cs",
-              "RelativeDocumentMoniker": "Models\\Project.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Project.cs",
-              "RelativeToolTip": "Models\\Project.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T06:45:33.062Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Profile.cs",
-              "DocumentMoniker": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Profile.cs",
-              "RelativeDocumentMoniker": "Models\\Profile.cs",
-              "ToolTip": "D:\\ALL\\Inspire\\portfolioAPI\\Models\\Profile.cs",
-              "RelativeToolTip": "Models\\Profile.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAowAYAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-17T06:41:43.6Z"
+              "WhenOpened": "2025-09-19T03:37:01.677Z"
             }
           ]
         }

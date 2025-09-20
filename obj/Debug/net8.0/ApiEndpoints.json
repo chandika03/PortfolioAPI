@@ -545,6 +545,32 @@
     "ReturnTypes": []
   },
   {
+    "ContainingType": "portfolioAPI.Controllers.ReferencesController",
+    "Method": "GetReference",
+    "RelativePath": "api/references/referenceName/{referenceName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "referenceName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "portfolioAPI.DTOs.ReferenceDTO.ReferenceReadDTO",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
     "ContainingType": "portfolioAPI.Controllers.SkillsController",
     "Method": "GetSkill",
     "RelativePath": "api/Skills",

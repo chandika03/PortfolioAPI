@@ -1,5 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using portfolioAPI.Models;
+using portfolioAPI.Repositories.GenericRepositories;
+using portfolioAPI.Repositories.SpecificRepositories.ReferenceSpecificRepositories;
 using portfolioAPI.Utilities;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -14,6 +16,8 @@ builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
+builder.Services.AddScoped<IGenericRepositories, GenericRepositories>();
+builder.Services.AddScoped<IReferenceSpecificRepositories, ReferenceSpecificRepositories>();
 builder.Services.AddAutoMapper(typeof(MappingProfile));
 
 var app = builder.Build();

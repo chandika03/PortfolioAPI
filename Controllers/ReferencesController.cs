@@ -8,6 +8,8 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
 using portfolioAPI.DTOs.ReferenceDTO;
 using portfolioAPI.Models;
+using portfolioAPI.Repositories.GenericRepositories;
+using portfolioAPI.Repositories.SpecificRepositories.ReferenceSpecificRepositories;
 
 namespace portfolioAPI.Controllers
 {
@@ -17,10 +19,14 @@ namespace portfolioAPI.Controllers
     {
         private readonly PortfolioContext _context;
         private readonly IMapper _mapper;
-        public ReferencesController(PortfolioContext context, IMapper mapper)
+        private readonly IGenericRepositories _genericRepositories;
+        private readonly IReferenceSpecificRepositories _referenceSpecificRepositories;
+        public ReferencesController(PortfolioContext context, IMapper mapper, IGenericRepositories genericRepositories, IReferenceSpecificRepositories referenceSpecificRepositories)
         {
             _context = context;
             _mapper = mapper;
+            _genericRepositories = genericRepositories;
+            _referenceSpecificRepositories = referenceSpecificRepositories;
         }
 
         // GET: api/References
@@ -37,8 +43,24 @@ namespace portfolioAPI.Controllers
         [HttpGet("{id}")]
         public async Task<ActionResult<ReferenceReadDTO>> GetReference(int id)
         {
-            var reference = await _context.Reference.FindAsync(id);
+            //var reference = await _context.Reference.FindAsync(id);
+            var reference = await _genericRepositories.GetbyID<Reference>(id);
             var referenceReadDTO = _mapper.Map<ReferenceReadDTO>(reference);    
+
+            if (reference == null)
+            {
+                return NotFound();
+            }
+            return Ok(referenceReadDTO);
+        }
+        // GET: api/References/5
+        [HttpGet]
+        [Route("~/api/references/referenceName/{referenceName}")]
+        public async Task<ActionResult<ReferenceReadDTO>> GetReference(string referenceName)
+        {
+            //var reference = await _context.Reference.FindAsync(id);
+            var reference = await _referenceSpecificRepositories.GetReferenceName(referenceName);
+            var referenceReadDTO = _mapper.Map<ReferenceReadDTO>(reference);
 
             if (reference == null)
             {
